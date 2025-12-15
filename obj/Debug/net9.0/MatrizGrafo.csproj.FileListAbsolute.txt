@@ -1,0 +1,15 @@
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net9.0\MatrizGrafo.exe
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net9.0\MatrizGrafo.deps.json
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net9.0\MatrizGrafo.runtimeconfig.json
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net9.0\MatrizGrafo.dll
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\bin\Debug\net9.0\MatrizGrafo.pdb
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\MatrizGrafo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\MatrizGrafo.AssemblyInfoInputs.cache
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\MatrizGrafo.AssemblyInfo.cs
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\MatrizGrafo.csproj.CoreCompileInputs.cache
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\MatrizGrafo.sourcelink.json
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\MatrizGrafo.dll
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\refint\MatrizGrafo.dll
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\MatrizGrafo.pdb
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\MatrizGrafo.genruntimeconfig.cache
+C:\Users\lanna\Downloads\Trabalho - Grafos\MatrizGrafoAdjacenciaAtividade\obj\Debug\net9.0\ref\MatrizGrafo.dll
